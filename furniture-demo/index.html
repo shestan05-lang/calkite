@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<!-- editable section -->
+<title>WoodLine Studio — custom furniture built to your space | Demo</title>
+<meta name="description" content="WoodLine Studio: custom kitchens, sliding wardrobes, walk-in closets and cabinets. Measurement, 3D design, made-to-measure production and installation." />
+<meta name="theme-color" content="#FAF6F0" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="WoodLine Studio — custom furniture built to your space and style" />
+<meta property="og:description" content="Kitchens, wardrobes, closets and cabinets with measurement, design and installation." />
+<meta property="og:image" content="../assets/og-furniture.svg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23A8754F'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23FAF6F0' font-family='Georgia' font-weight='bold'%3EW%3C/text%3E%3C/svg%3E" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: '#FAF6F0',   // editable
+          sand:  '#F1E8DC',   // editable
+          wood:  { DEFAULT: '#A8754F', dark: '#7C5638' }, // editable
+          ink:   '#3A2E25',   // editable
+          stone: '#8A7B6B',   // editable
+          line:  '#E7DCCD',   // editable
+        },
+        fontFamily: {
+          head: ['Fraunces', 'serif'],
+          sans: ['Inter', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html{scroll-behavior:smooth}
+  body{background:#FAF6F0}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}*{scroll-behavior:auto!important}}
+</style>
+</head>
+
+<body class="bg-cream font-sans text-ink antialiased selection:bg-wood/20">
+
+<!-- editable section -->
+<header class="fixed inset-x-0 top-0 z-50">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="mt-4 flex items-center justify-between rounded-full border border-line bg-cream/80 px-5 py-3 backdrop-blur-md" data-bar>
+      <!-- editable section -->
+      <a href="#top" class="font-head text-xl font-600 tracking-tight text-ink">WoodLine<span class="text-wood"> Studio</span></a>
+      <nav class="hidden items-center gap-8 text-sm text-stone md:flex">
+        <a href="#cats" class="hover:text-ink">Categories</a>
+        <a href="#adv" class="hover:text-ink">Benefits</a>
+        <a href="#quiz" class="hover:text-ink">Estimate</a>
+        <a href="#works" class="hover:text-ink">Projects</a>
+        <a href="#faq" class="hover:text-ink">FAQ</a>
+      </nav>
+      <a href="#quiz" class="rounded-full bg-ink px-5 py-2 text-sm font-medium text-cream transition hover:bg-wood-dark">Calculate</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================ 1. HERO ============================================================ -->
+<section id="top" class="relative overflow-hidden pt-36 pb-24 md:pt-44">
+  <div class="pointer-events-none absolute right-0 top-0 h-[420px] w-[420px] rounded-full bg-sand blur-[120px]"></div>
+  <div class="relative mx-auto grid max-w-6xl items-center gap-14 px-4 lg:grid-cols-2">
+    <div class="reveal">
+      <span class="inline-flex items-center gap-2 rounded-full border border-line bg-white/60 px-4 py-1.5 text-xs font-medium uppercase tracking-widest text-wood">
+        <span class="h-1.5 w-1.5 rounded-full bg-wood"></span> furniture studio
+      </span>
+      <h1 class="mt-6 font-head text-5xl font-500 leading-[1.05] text-ink md:text-7xl">
+        Custom furniture <span class="italic text-wood">made to your space</span> and style
+      </h1>
+      <p class="mt-6 max-w-md text-lg text-stone">
+        Kitchens, wardrobes, closets and cabinets with measurement, design and installation.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="#quiz" class="rounded-full bg-wood px-7 py-4 text-base font-medium text-white shadow-lg shadow-wood/20 transition hover:bg-wood-dark">Get a quote</a>
+        <a href="#works" class="rounded-full border border-line bg-white px-7 py-4 text-base font-medium text-ink transition hover:border-wood">View examples</a>
+      </div>
+      <div class="mt-10 flex items-center gap-8 text-sm text-stone">
+        <div><p class="font-head text-3xl text-ink">7 years</p><p>of furniture experience</p></div>
+        <div class="h-10 w-px bg-line"></div>
+        <div><p class="font-head text-3xl text-ink">3D</p><p>design before payment</p></div>
+        <div class="h-10 w-px bg-line"></div>
+        <div><p class="font-head text-3xl text-ink">∞</p><p>sizes and layouts</p></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="relative">
+        <!-- editable section -->
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80" alt="Custom light-toned kitchen" class="aspect-[4/5] w-full rounded-[28px] object-cover shadow-2xl" loading="eager" />
+        <div class="absolute -left-4 bottom-6 rounded-2xl border border-line bg-white/90 p-4 shadow-xl backdrop-blur">
+          <p class="text-xs text-stone">Measurement and design</p>
+          <p class="font-head text-2xl text-ink">free</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- editable section -->
+<section id="cats" class="py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="reveal mb-12 max-w-xl">
+      <p class="font-head text-sm uppercase tracking-widest text-wood">Categories</p>
+      <h2 class="mt-2 font-head text-4xl font-500 text-ink md:text-5xl">What we make</h2>
+    </div>
+    <!-- editable section -->
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <a href="#quiz" class="reveal group rounded-3xl border border-line bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="grid h-12 w-12 place-items-center rounded-2xl bg-sand text-wood"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 9v12"/></svg></div>
+        <h3 class="mt-5 font-head text-2xl text-ink">Kitchens</h3>
+        <p class="mt-1 text-sm text-stone">Ergonomics, convenient storage and appliances fitted to your space.</p>
+      </a>
+      <a href="#quiz" class="reveal group rounded-3xl border border-line bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="grid h-12 w-12 place-items-center rounded-2xl bg-sand text-wood"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 3v18M8 8h.01M16 8h.01"/></svg></div>
+        <h3 class="mt-5 font-head text-2xl text-ink">Sliding wardrobes</h3>
+        <p class="mt-1 text-sm text-stone">Sliding systems and internal storage for your belongings.</p>
+      </a>
+      <a href="#quiz" class="reveal group rounded-3xl border border-line bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="grid h-12 w-12 place-items-center rounded-2xl bg-sand text-wood"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-8h6v8"/></svg></div>
+        <h3 class="mt-5 font-head text-2xl text-ink">Walk-in closets</h3>
+        <p class="mt-1 text-sm text-stone">Open and closed systems for an entire room.</p>
+      </a>
+      <a href="#quiz" class="reveal group rounded-3xl border border-line bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="grid h-12 w-12 place-items-center rounded-2xl bg-sand text-wood"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 12V5h14v7M3 12h18v7H3z"/></svg></div>
+        <h3 class="mt-5 font-head text-2xl text-ink">Bathroom furniture</h3>
+        <p class="mt-1 text-sm text-stone">Moisture-resistant vanities and cabinets for bathroom fixtures.</p>
+      </a>
+      <a href="#quiz" class="reveal group rounded-3xl border border-line bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="grid h-12 w-12 place-items-center rounded-2xl bg-sand text-wood"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 4v6"/></svg></div>
+        <h3 class="mt-5 font-head text-2xl text-ink">Entryway furniture</h3>
+        <p class="mt-1 text-sm text-stone">Compact solutions for narrow hallways.</p>
+      </a>
+      <a href="#quiz" class="reveal group rounded-3xl border border-line bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl">
+        <div class="grid h-12 w-12 place-items-center rounded-2xl bg-sand text-wood"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="7" width="16" height="11" rx="2"/><path d="M4 12h16M9 18v2M15 18v2"/></svg></div>
+        <h3 class="mt-5 font-head text-2xl text-ink">Cabinets and dressers</h3>
+        <p class="mt-1 text-sm text-stone">Standalone pieces tailored to your interior and dimensions.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- editable section -->
+<section id="adv" class="bg-sand py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="reveal mb-12 max-w-xl">
+      <p class="font-head text-sm uppercase tracking-widest text-wood">Benefits</p>
+      <h2 class="mt-2 font-head text-4xl font-500 text-ink md:text-5xl">Why clients choose us</h2>
+    </div>
+    <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-5">
+      <div class="reveal rounded-3xl bg-white p-6"><div class="font-head text-3xl text-wood">01</div><h3 class="mt-3 font-head text-xl text-ink">Free estimate</h3><p class="mt-1 text-sm text-stone">A preliminary estimate before work begins.</p></div>
+      <div class="reveal rounded-3xl bg-white p-6"><div class="font-head text-3xl text-wood">02</div><h3 class="mt-3 font-head text-xl text-ink">Measurement</h3><p class="mt-1 text-sm text-stone">We take exact measurements on site.</p></div>
+      <div class="reveal rounded-3xl bg-white p-6"><div class="font-head text-3xl text-wood">03</div><h3 class="mt-3 font-head text-xl text-ink">3D visualization</h3><p class="mt-1 text-sm text-stone">You see the furniture before production.</p></div>
+      <div class="reveal rounded-3xl bg-white p-6"><div class="font-head text-3xl text-wood">04</div><h3 class="mt-3 font-head text-xl text-ink">Made to measure</h3><p class="mt-1 text-sm text-stone">Built exactly for your room and niche.</p></div>
+      <div class="reveal rounded-3xl bg-white p-6"><div class="font-head text-3xl text-wood">05</div><h3 class="mt-3 font-head text-xl text-ink">Installation</h3><p class="mt-1 text-sm text-stone">We assemble and secure everything carefully.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- editable section -->
+<section id="quiz" class="py-20 md:py-28">
+  <div class="mx-auto max-w-3xl px-4">
+    <div class="reveal overflow-hidden rounded-3xl border border-line bg-white shadow-xl">
+      <!-- editable section -->
+      <div class="flex items-center justify-between border-b border-line px-7 py-5">
+        <div><p class="font-head text-2xl text-ink">Cost calculator</p><p class="text-sm text-stone">Step <span data-step-now>1</span> of 5</p></div>
+        <div class="h-2 w-28 overflow-hidden rounded-full bg-sand"><div data-progress class="h-full w-1/5 rounded-full bg-wood transition-all duration-300"></div></div>
+      </div>
+
+      <form id="quizForm" class="p-7">
+        <!-- Step 1 -->
+        <div data-quizstep class="space-y-3">
+          <p class="font-medium text-ink">What do you need made?</p>
+          <div class="grid gap-3 sm:grid-cols-2" data-options="product">
+            <button type="button" data-val="Kitchen" class="rounded-2xl border border-line px-4 py-3 text-left transition hover:border-wood">Kitchen</button>
+            <button type="button" data-val="Sliding wardrobe" class="rounded-2xl border border-line px-4 py-3 text-left transition hover:border-wood">Sliding wardrobe</button>
+            <button type="button" data-val="Walk-in closet" class="rounded-2xl border border-line px-4 py-3 text-left transition hover:border-wood">Walk-in closet</button>
+            <button type="button" data-val="Other" class="rounded-2xl border border-line px-4 py-3 text-left transition hover:border-wood">Other</button>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div data-quizstep class="hidden space-y-3">
+          <p class="font-medium text-ink">Approximate dimensions</p>
+          <input name="size" placeholder="For example, 3 × 2.7 m" class="w-full rounded-2xl border border-line px-4 py-3 outline-none focus:border-wood" />
+        </div>
+        <!-- Step 3 -->
+        <div data-quizstep class="hidden space-y-3">
+          <p class="font-medium text-ink">Material / style</p>
+          <div class="grid gap-3 sm:grid-cols-3" data-options="style">
+            <button type="button" data-val="Light board" class="rounded-2xl border border-line px-4 py-3 transition hover:border-wood">Light</button>
+            <button type="button" data-val="Wood/veneer" class="rounded-2xl border border-line px-4 py-3 transition hover:border-wood">Wood</button>
+            <button type="button" data-val="Modern" class="rounded-2xl border border-line px-4 py-3 transition hover:border-wood">Modern</button>
+          </div>
+        </div>
+        <!-- Step 4 -->
+        <div data-quizstep class="hidden space-y-3">
+          <p class="font-medium text-ink">Your city</p>
+          <input name="city" placeholder="City" class="w-full rounded-2xl border border-line px-4 py-3 outline-none focus:border-wood" />
+        </div>
+        <!-- Step 5 -->
+        <div data-quizstep class="hidden space-y-3">
+          <p class="font-medium text-ink">Phone for estimate</p>
+          <input name="phone" type="tel" required placeholder="+1 555 000 0000" class="w-full rounded-2xl border border-line px-4 py-3 outline-none focus:border-wood" />
+          <p class="text-xs text-stone">We will send the result to WhatsApp and reply with a preliminary cost.</p>
+        </div>
+
+        <!-- editable section -->
+        <div class="mt-7 flex items-center justify-between gap-3">
+          <button type="button" data-back class="rounded-full border border-line px-5 py-3 text-sm font-medium text-stone transition hover:border-wood disabled:opacity-40" disabled>Back</button>
+          <button type="button" data-next class="rounded-full bg-wood px-7 py-3 text-sm font-semibold text-white transition hover:bg-wood-dark">Next</button>
+          <button type="submit" data-submit class="hidden rounded-full bg-wood px-7 py-3 text-sm font-semibold text-white transition hover:bg-wood-dark">Get an estimate</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- editable section -->
+<section id="works" class="bg-sand py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="reveal mb-12 max-w-xl">
+      <p class="font-head text-sm uppercase tracking-widest text-wood">Portfolio</p>
+      <h2 class="mt-2 font-head text-4xl font-500 text-ink md:text-5xl">Project examples</h2>
+    </div>
+    <!-- editable section -->
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <figure class="reveal group overflow-hidden rounded-3xl bg-white shadow-sm"><div class="overflow-hidden"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80" alt="Light-toned kitchen" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy"/></div><figcaption class="p-5"><h3 class="font-head text-xl text-ink">Light-toned kitchen</h3><p class="text-sm text-stone">Matte fronts, built-in appliances</p></figcaption></figure>
+      <figure class="reveal group overflow-hidden rounded-3xl bg-white shadow-sm"><div class="overflow-hidden"><img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=700&q=80" alt="Entryway wardrobe" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy"/></div><figcaption class="p-5"><h3 class="font-head text-xl text-ink">Entryway wardrobe</h3><p class="text-sm text-stone">Built for a narrow hallway</p></figcaption></figure>
+      <figure class="reveal group overflow-hidden rounded-3xl bg-white shadow-sm"><div class="overflow-hidden"><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=700&q=80" alt="Walk-in closet" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy"/></div><figcaption class="p-5"><h3 class="font-head text-xl text-ink">Walk-in closet</h3><p class="text-sm text-stone">Open system with lighting</p></figcaption></figure>
+      <figure class="reveal group overflow-hidden rounded-3xl bg-white shadow-sm"><div class="overflow-hidden"><img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=700&q=80" alt="Bathroom furniture" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy"/></div><figcaption class="p-5"><h3 class="font-head text-xl text-ink">Bathroom furniture</h3><p class="text-sm text-stone">Moisture-resistant vanity unit</p></figcaption></figure>
+      <figure class="reveal group overflow-hidden rounded-3xl bg-white shadow-sm"><div class="overflow-hidden"><img src="https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&fit=crop&w=700&q=80" alt="Workspace" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy"/></div><figcaption class="p-5"><h3 class="font-head text-xl text-ink">Workspace</h3><p class="text-sm text-stone">Desk with shelving for a niche</p></figcaption></figure>
+      <figure class="reveal group overflow-hidden rounded-3xl bg-white shadow-sm"><div class="overflow-hidden"><img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=700&q=80" alt="Dresser" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy"/></div><figcaption class="p-5"><h3 class="font-head text-xl text-ink">Dresser</h3><p class="text-sm text-stone">A standalone piece matching the interior</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- editable section -->
+<section class="py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-4">
+    <div class="reveal mb-12 max-w-xl">
+      <p class="font-head text-sm uppercase tracking-widest text-wood">Process</p>
+      <h2 class="mt-2 font-head text-4xl font-500 text-ink md:text-5xl">How the work goes</h2>
+    </div>
+    <div class="grid gap-4 md:grid-cols-5">
+      <div class="reveal rounded-2xl border border-line p-6 text-center"><div class="mx-auto grid h-11 w-11 place-items-center rounded-full bg-wood font-head text-lg text-white">1</div><h3 class="mt-4 font-head text-lg text-ink">Request</h3><p class="mt-1 text-sm text-stone">We discuss the task</p></div>
+      <div class="reveal rounded-2xl border border-line p-6 text-center"><div class="mx-auto grid h-11 w-11 place-items-center rounded-full bg-wood font-head text-lg text-white">2</div><h3 class="mt-4 font-head text-lg text-ink">Measurement</h3><p class="mt-1 text-sm text-stone">We take measurements</p></div>
+      <div class="reveal rounded-2xl border border-line p-6 text-center"><div class="mx-auto grid h-11 w-11 place-items-center rounded-full bg-wood font-head text-lg text-white">3</div><h3 class="mt-4 font-head text-lg text-ink">Design</h3><p class="mt-1 text-sm text-stone">3D and estimate</p></div>
+      <div class="reveal rounded-2xl border border-line p-6 text-center"><div class="mx-auto grid h-11 w-11 place-items-center rounded-full bg-wood font-head text-lg text-white">4</div><h3 class="mt-4 font-head text-lg text-ink">Production</h3><p class="mt-1 text-sm text-stone">Manufacturing</p></div>
+      <div class="reveal rounded-2xl border border-line p-6 text-center"><div class="mx-auto grid h-11 w-11 place-items-center rounded-full bg-wood font-head text-lg text-white">5</div><h3 class="mt-4 font-head text-lg text-ink">Installation</h3><p class="mt-1 text-sm text-stone">Assembly and installation</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 7. FAQ ============================================================ -->
+<section id="faq" class="bg-sand py-20 md:py-28">
+  <div class="mx-auto max-w-3xl px-4">
+    <div class="reveal mb-10 text-center">
+      <p class="font-head text-sm uppercase tracking-widest text-wood">Questions</p>
+      <h2 class="mt-2 font-head text-4xl font-500 text-ink md:text-5xl">FAQ</h2>
+    </div>
+    <div class="space-y-3" data-faq>
+      <div class="reveal rounded-2xl border border-line bg-white">
+        <button class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-medium text-ink" aria-expanded="false">How long does production take?<svg class="h-5 w-5 shrink-0 text-wood transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="grid grid-rows-[0fr] transition-all duration-300"><div class="overflow-hidden"><p class="px-6 pb-5 text-sm text-stone">On average 2–4 weeks depending on complexity and materials. The exact timeline is stated in the project.</p></div></div>
+      </div>
+      <div class="reveal rounded-2xl border border-line bg-white">
+        <button class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-medium text-ink" aria-expanded="false">Can you estimate from photos?<svg class="h-5 w-5 shrink-0 text-wood transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="grid grid-rows-[0fr] transition-all duration-300"><div class="overflow-hidden"><p class="px-6 pb-5 text-sm text-stone">Yes, photos and approximate dimensions are enough for a preliminary estimate. The final price comes after measurement.</p></div></div>
+      </div>
+      <div class="reveal rounded-2xl border border-line bg-white">
+        <button class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-medium text-ink" aria-expanded="false">What materials do you use?<svg class="h-5 w-5 shrink-0 text-wood transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="grid grid-rows-[0fr] transition-all duration-300"><div class="overflow-hidden"><p class="px-6 pb-5 text-sm text-stone">Laminated chipboard, MDF, veneer and reliable hardware. We match materials to your budget and style.</p></div></div>
+      </div>
+      <div class="reveal rounded-2xl border border-line bg-white">
+        <button class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-medium text-ink" aria-expanded="false">Is staged payment possible?<svg class="h-5 w-5 shrink-0 text-wood transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="grid grid-rows-[0fr] transition-all duration-300"><div class="overflow-hidden"><p class="px-6 pb-5 text-sm text-stone">Payment can be split by stages: prepayment, after design and on installation. Terms are discussed individually.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- editable section -->
+<section class="py-20 md:py-28">
+  <div class="mx-auto max-w-5xl px-4">
+    <div class="reveal rounded-[32px] bg-ink p-10 text-center text-cream md:p-16">
+      <h2 class="font-head text-4xl font-500 md:text-5xl">Send your dimensions and get a preliminary estimate</h2>
+      <p class="mx-auto mt-4 max-w-xl text-cream/70">Measurement and design are free. We show a 3D preview before production starts.</p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a href="https://t.me/r1mans" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-[#2AABEE] px-7 py-4 font-medium text-white transition hover:brightness-110">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M21.94 4.66L18.9 19c-.23 1-.83 1.25-1.68.78l-4.65-3.43-2.24 2.16c-.25.25-.46.46-.93.46l.33-4.72L18.4 6.1c.37-.33-.08-.51-.58-.18L6.2 13.18l-4.6-1.44c-1-.31-1.02-1 .21-1.48L20.66 3.2c.83-.31 1.56.2 1.28 1.46z"/></svg>
+          Message on Telegram
+        </a>
+        <a href="https://wa.me/79937661598" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-7 py-4 font-medium text-ink transition hover:brightness-110">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.7-.84-2-.94-.26-.1-.46-.15-.65.15-.2.3-.74.94-.9 1.13-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.34.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.65-1.57-.9-2.15-.24-.57-.48-.49-.65-.5h-.56c-.2 0-.5.07-.77.37-.26.3-1 .98-1 2.4 0 1.4 1.03 2.76 1.17 2.96.15.2 2.03 3.1 4.92 4.35.69.3 1.22.47 1.64.6.69.22 1.31.19 1.8.12.55-.08 1.7-.7 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.27-.2-.56-.34zM12 2a10 10 0 00-8.6 15.06L2 22l5.06-1.33A10 10 0 1012 2z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- editable section -->
+<footer class="border-t border-line py-10">
+  <div class="mx-auto max-w-6xl px-4 text-center">
+    <div class="font-head text-xl text-ink">WoodLine<span class="text-wood"> Studio</span></div>
+    <p class="mt-3 text-sm text-stone">Custom furniture · measurement · design · installation</p>
+    <p class="mt-4 text-xs text-stone/70">Demo website. Not an official company website.</p>
+  </div>
+</footer>
+
+<!-- editable section -->
+<a href="https://t.me/r1mans" target="_blank" rel="noopener"
+   class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full bg-wood px-5 py-3.5 font-medium text-white shadow-xl shadow-wood/30 transition hover:bg-wood-dark">
+  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M21.94 4.66L18.9 19c-.23 1-.83 1.25-1.68.78l-4.65-3.43-2.24 2.16c-.25.25-.46.46-.93.46l.33-4.72L18.4 6.1c.37-.33-.08-.51-.58-.18L6.2 13.18l-4.6-1.44c-1-.31-1.02-1 .21-1.48L20.66 3.2c.83-.31 1.56.2 1.28 1.46z"/></svg>
+  Message us
+</a>
+
+<script>
+  // editable
+  const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // editable
+  const bar = document.querySelector('[data-bar]');
+  addEventListener('scroll', () => bar.classList.toggle('shadow-lg', scrollY > 10), { passive: true });
+
+  // editable
+  document.querySelectorAll('[data-faq] > div').forEach(item => {
+    const btn = item.querySelector('button'), panel = item.querySelector('.grid'), icon = item.querySelector('svg');
+    btn.addEventListener('click', () => {
+      const open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!open));
+      panel.style.gridTemplateRows = open ? '0fr' : '1fr';
+      icon.style.transform = open ? '' : 'rotate(180deg)';
+    });
+  });
+
+  // editable
+  const WHATSAPP = 'https:// editable
+  (function quiz() {
+    const form = document.getElementById('quizForm');
+    const steps = [...form.querySelectorAll('[data-quizstep]')];
+    const nowEl = document.querySelector('[data-step-now]');
+    const progress = document.querySelector('[data-progress]');
+    const backBtn = form.querySelector('[data-back]');
+    const nextBtn = form.querySelector('[data-next]');
+    const submitBtn = form.querySelector('[data-submit]');
+    const answers = { product: '', style: '' };
+    let i = 0;
+
+    // editable
+    form.querySelectorAll('[data-options]').forEach(group => {
+      const key = group.dataset.options;
+      group.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+        group.querySelectorAll('button').forEach(x => x.classList.remove('border-wood', 'bg-sand'));
+        b.classList.add('border-wood', 'bg-sand');
+        answers[key] = b.dataset.val;
+      }));
+    });
+
+    function render() {
+      steps.forEach((s, idx) => s.classList.toggle('hidden', idx !== i));
+      nowEl.textContent = i + 1;
+      progress.style.width = ((i + 1) / steps.length * 100) + '%';
+      backBtn.disabled = i === 0;
+      nextBtn.classList.toggle('hidden', i === steps.length - 1);
+      submitBtn.classList.toggle('hidden', i !== steps.length - 1);
+    }
+    nextBtn.addEventListener('click', () => { if (i < steps.length - 1) { i++; render(); } });
+    backBtn.addEventListener('click', () => { if (i > 0) { i--; render(); } });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const text =
+        'Furniture estimate request (WoodLine Studio)\n' +
+        'Product: ' + (answers.product || '—') + '\n' +
+        'Dimensions: ' + (form.size.value || '—') + '\n' +
+        'Style: ' + (answers.style || '—') + '\n' +
+        'City: ' + (form.city.value || '—') + '\n' +
+        'Phone: ' + form.phone.value;
+      window.open(WHATSAPP + '?text=' + encodeURIComponent(text), '_blank');
+    });
+    render();
+  })();
+</script>
+</body>
+</html>
